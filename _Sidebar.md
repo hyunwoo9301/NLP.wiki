@@ -1,9 +1,9 @@
 * [[Home|Home]]
 * 공통
   * [[구성도|https://github.com/hyunwoo9301/Bot/wiki/%EA%B5%AC%EC%84%B1%EB%8F%84]]
+  * [[복잡한문장|https://github.com/hyunwoo9301/Bot/wiki/%EB%B3%B5%EC%9E%A1%ED%95%9C%EB%AC%B8%EC%9E%A5]]
 * 챗봇+비즈니스 서버
   * [[다이얼로그|https://github.com/hyunwoo9301/Bot/wiki/%EB%8B%A4%EC%9D%B4%EC%96%BC%EB%A1%9C%EA%B7%B8]]
-  * [[복잡한문장|https://github.com/hyunwoo9301/Bot/wiki/%EB%B3%B5%EC%9E%A1%ED%95%9C%EB%AC%B8%EC%9E%A5]]
 * 자연어 이해 서버
   * [[자연어 이해|자연어 이해]]
 * 참고자료

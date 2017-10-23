@@ -11,3 +11,5 @@
   * [[데이터리소스|https://github.com/hyunwoo9301/Bot/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0%EB%A6%AC%EC%86%8C%EC%8A%A4]]
 * 개발계획
   * [[개발과제|https://github.com/hyunwoo9301/Bot/wiki/%EA%B0%9C%EB%B0%9C%EA%B3%BC%EC%A0%9C]]
+* 종합설계
+  * [[종합설계 중간보고|https://github.com/hyunwoo9301/Bot/wiki/%EC%A2%85%ED%95%A9%EC%84%A4%EA%B3%84-%EC%A4%91%EA%B0%84%EB%B3%B4%EA%B3%A0]]
